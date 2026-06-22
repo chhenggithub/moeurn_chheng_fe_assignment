@@ -4,7 +4,7 @@ import Dashboard from "@/components/pages/Dashboard.vue";
 
 import { createRouter, createWebHistory } from "vue-router";
 
-const routers = [
+const routes = [
   {
     path: "/",
     name: "SignIn",
@@ -28,7 +28,7 @@ const routers = [
 
 const router = createRouter({
   history: createWebHistory(),
-  routes: routers,
+  routes: routes,
 });
 
 export default router;
