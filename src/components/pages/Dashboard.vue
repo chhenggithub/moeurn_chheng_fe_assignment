@@ -1,11 +1,4 @@
 <template>
-  <!-- Navbar -->
-  <Navbar></Navbar>
-  <!-- /.navbar-->
-
-  <!-- Main Sidebar Container -->
-  <Sidebar></Sidebar>
-
   <!-- Content Wrapper. Contains page content -->
   <div class="content-wrapper" style="min-height: 244.8px">
     <!-- Content Header (Page header) -->
@@ -104,17 +97,4 @@
     <!-- /.content -->
   </div>
   <!-- /.content-wrapper -->
-
-  <!-- Control Sidebar -->
-  <ControlSidebar></ControlSidebar>
-  <!-- /.control-sidebar -->
-
-  <!-- Main Footer -->
-  <Footer></Footer>
 </template>
-<script setup>
-import Navbar from "@/components/includes/Navbar.vue";
-import Sidebar from "@/components/includes/Sidebar.vue";
-import ControlSidebar from "@/components/includes/ControlSidebar.vue";
-import Footer from "@/components/includes/Footer.vue";
-</script>
